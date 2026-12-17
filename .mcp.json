@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "holywants": {
+      "type": "http",
+      "url": "https://holywants.com/mcp"
+    },
+    "holywants-catalog": {
+      "type": "http",
+      "url": "https://holywants.com/mcp/catalog"
+    }
+  }
+}

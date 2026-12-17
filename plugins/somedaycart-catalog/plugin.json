@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "somedaycart-catalog",
+  "version": "0.3.0",
+  "description": "Browse and search HolyWants curated gift guides, design catalogs, and verified deals through zero-auth MCP.",
+  "author": {
+    "name": "HolyWants",
+    "url": "https://holywants.com"
+  },
+  "homepage": "https://holywants.com/explore",
+  "repository": "https://github.com/holywants/plugins",
+  "license": "MIT",
+  "keywords": [
+    "shopping",
+    "gifts",
+    "deals",
+    "catalog",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "auth": {
+        "type": "none"
+      },
+      "interface": {
+        "displayName": "HolyWants Catalog",
+        "shortDescription": "Curated gift guides & deals",
+        "longDescription": "Discover curated gift guides, workspace and tech picks, design books, coffee gear, watches, everyday carry, and verified product deals on HolyWants without connecting an account. Search by keyword, theme tag, category, shipping region, or maximum price and link directly to HolyWants catalog pages. Read-only and free to use; HolyWants is not a store and never processes orders or payments.",
+        "developerName": "HolyWants",
+        "category": "Shopping",
+        "capabilities": [
+          "Read"
+        ],
+        "defaultPrompt": [
+          "What curated gift guides and design catalogs are available on HolyWants?",
+          "Find well-designed coffee gear gift ideas under $150 on HolyWants.",
+          "Search HolyWants workspace and desk picks that ship to the EU."
+        ],
+        "brandColor": "#562488",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "somedaycart-catalog",
+  "version": "0.3.0",
+  "description": "Zero-auth MCP catalog for HolyWants curated gift guides, design picks, and verified deals.",
+  "author": {
+    "name": "HolyWants"
+  },
+  "homepage": "https://holywants.com/explore",
+  "repository": "https://github.com/holywants/plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://holywants.com/privacy",
+  "mcpServers": "./.mcp.json"
+}

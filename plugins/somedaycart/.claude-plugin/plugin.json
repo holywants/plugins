@@ -1,0 +1,15 @@
+{
+  "name": "somedaycart",
+  "version": "0.3.0",
+  "description": "Manage your HolyWants wishlists, save product links from any store or social post, check prices in supported stores, and reserve friends' gifts via OAuth MCP.",
+  "author": {
+    "name": "HolyWants",
+    "url": "https://holywants.com"
+  },
+  "homepage": "https://holywants.com/agent",
+  "repository": "https://github.com/holywants/plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://holywants.com/privacy",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

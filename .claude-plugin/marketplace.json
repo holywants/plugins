@@ -1,0 +1,38 @@
+{
+  "name": "somedaycart",
+  "owner": {
+    "name": "HolyWants"
+  },
+  "metadata": {
+    "description": "HolyWants plugins for managing personal wishlists via OAuth MCP and browsing curated gift catalogs without sign-in.",
+    "version": "0.3.0"
+  },
+  "plugins": [
+    {
+      "name": "somedaycart",
+      "source": "./plugins/somedaycart",
+      "description": "Manage HolyWants wishlists, save links from any store or social post, check prices in supported stores, and reserve friends' gifts via OAuth MCP.",
+      "version": "0.3.0",
+      "author": {
+        "name": "HolyWants"
+      },
+      "homepage": "https://holywants.com/agent",
+      "repository": "https://github.com/holywants/plugins",
+      "license": "MIT",
+      "category": "shopping"
+    },
+    {
+      "name": "somedaycart-catalog",
+      "source": "./plugins/somedaycart-catalog",
+      "description": "Browse and search HolyWants curated gift guides, design catalogs, and verified deals through zero-auth MCP.",
+      "version": "0.3.0",
+      "author": {
+        "name": "HolyWants"
+      },
+      "homepage": "https://holywants.com/explore",
+      "repository": "https://github.com/holywants/plugins",
+      "license": "MIT",
+      "category": "shopping"
+    }
+  ]
+}

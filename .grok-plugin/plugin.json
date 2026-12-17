@@ -1,0 +1,28 @@
+{
+  "name": "holywants",
+  "version": "0.3.0",
+  "description": "Manage your HolyWants wishlists, save product links from any store or social post, check prices in supported stores, browse curated gift catalogs, and reserve friends' gifts via remote MCP.",
+  "author": {
+    "name": "HolyWants",
+    "url": "https://holywants.com"
+  },
+  "homepage": "https://holywants.com/agent",
+  "repository": "https://github.com/holywants/plugins",
+  "license": "MIT",
+  "keywords": [
+    "holywants",
+    "wishlist",
+    "shopping",
+    "gifts",
+    "price-tracking",
+    "mcp"
+  ],
+  "skills": [
+    ".agents/skills/save-item",
+    ".agents/skills/review-cart",
+    ".agents/skills/organize-cart",
+    ".agents/skills/export-cart",
+    ".agents/skills/somedaycart"
+  ],
+  "mcpServers": "./.mcp.json"
+}

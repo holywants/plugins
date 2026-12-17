@@ -1,0 +1,20 @@
+{
+  "name": "holywants",
+  "version": "0.3.0",
+  "description": "Manage your HolyWants wishlists, save product links from any store or social post, check prices in supported stores, and reserve friends' gifts via remote OAuth MCP.",
+  "author": {
+    "name": "HolyWants",
+    "url": "https://holywants.com"
+  },
+  "homepage": "https://holywants.com/agent",
+  "repository": "https://github.com/holywants/plugins",
+  "license": "MIT",
+  "keywords": [
+    "holywants",
+    "wishlist",
+    "shopping",
+    "gifts",
+    "price-tracking",
+    "mcp"
+  ]
+}

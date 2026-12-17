@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "somedaycart",
+  "version": "0.3.0",
+  "description": "Manage HolyWants through authenticated MCP: save links, organize wishlists, check prices in supported stores, read public pages, and reserve gifts.",
+  "author": {
+    "name": "HolyWants",
+    "url": "https://holywants.com"
+  },
+  "homepage": "https://holywants.com/agent",
+  "repository": "https://github.com/holywants/plugins",
+  "license": "MIT",
+  "keywords": [
+    "shopping",
+    "wishlist",
+    "gifts",
+    "cart",
+    "mcp",
+    "mcp-apps"
+  ],
+  "extensions": {
+    "com.openai": {
+      "auth": {
+        "type": "oauth"
+      },
+      "interface": {
+        "displayName": "HolyWants",
+        "shortDescription": "Your universal AI wishlist",
+        "longDescription": "Save products from any online store or from Instagram Reels, TikTok, YouTube, and X posts straight into My Cart. Organize items into public, private, or shared wishlists, set priorities, mark items as Bought, check automatic price watches on supported stores (currently IKEA España and Pakt), browse friends' public pages, reserve gifts privately, and view interactive wish cards in compatible MCP Apps hosts. HolyWants is free today, is not a store, and never places orders or processes payments.",
+        "developerName": "HolyWants",
+        "category": "Shopping",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "defaultPrompt": [
+          "Show my HolyWants Buy next list and help me decide what to prioritize.",
+          "Save this product link to my HolyWants and put it in my Home wishlist.",
+          "Check my friend's HolyWants public page and suggest a gift under $100."
+        ],
+        "brandColor": "#562488",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

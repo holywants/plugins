@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "somedaycart-catalog": {
+      "type": "streamable-http",
+      "url": "https://holywants.com/mcp/catalog"
+    }
+  }
+}

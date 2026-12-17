@@ -1,0 +1,22 @@
+{
+  "name": "holywants-catalog",
+  "displayName": "HolyWants Catalog",
+  "version": "0.3.0",
+  "description": "Zero-auth read-only MCP server to browse and search HolyWants curated gift guides, design picks, and verified deals.",
+  "author": {
+    "name": "HolyWants",
+    "url": "https://holywants.com"
+  },
+  "homepage": "https://holywants.com/explore",
+  "repository": "https://github.com/holywants/plugins",
+  "license": "MIT",
+  "keywords": [
+    "shopping",
+    "gifts",
+    "deals",
+    "catalog",
+    "mcp"
+  ],
+  "logo": "./assets/logo.png",
+  "mcpServers": "./.mcp.json"
+}
